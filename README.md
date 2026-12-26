@@ -1,18 +1,20 @@
-# Trần Đức Trung
+# 👋 Hi, I'm Trần Đức Trung
 
-Lập trình viên định hướng web fullstack
-Đang khá hứng thú với IOT
+🎓 Information Technology student and developer focused on full-stack web.<br>
+💻 I use Java, Spring Boot and MySQL on the backend, React and Angular on the frontend.<br>
+🔌 Currently quite interested in IoT.<br>
+🎧 Outside of class, I enjoy music and video games.
 
-### Backend
+### ⚙️ Backend
 
 ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4E8A28?style=for-the-badge&logo=springboot&logoColor=white)
 
-### Database
+### 🗄️ Database
 
 ![MySQL](https://img.shields.io/badge/MySQL-3E6E93?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Frontend
+### 🎨 Frontend
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-C3002F?style=for-the-badge&logo=angular&logoColor=white)
@@ -20,13 +22,13 @@ Lập trình viên định hướng web fullstack
 ![HTML](https://img.shields.io/badge/HTML-D9431E?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
-### Khác
+### 🧰 Other
 
 ![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge)
 ![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-D9411E?style=for-the-badge&logo=git&logoColor=white)
 
-### Hứng thú với IoT
+### 📡 Interested in IoT
 
 ![C](https://img.shields.io/badge/C-3B5BA5?style=for-the-badge)
 ![IoT](https://img.shields.io/badge/IoT-0F766E?style=for-the-badge)
