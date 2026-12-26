@@ -1,6 +1,7 @@
 # Trần Đức Trung
 
-Lập trình viên định hướng web fullstack, đang tìm tòi và học thêm về IoT.
+Lập trình viên định hướng web fullstack
+Đang khá hứng thú với IOT
 
 ### Backend
 
@@ -25,7 +26,7 @@ Lập trình viên định hướng web fullstack, đang tìm tòi và học th�
 ![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-D9411E?style=for-the-badge&logo=git&logoColor=white)
 
-### Đang học về IoT
+### Hứng thú với IoT
 
 ![C](https://img.shields.io/badge/C-3B5BA5?style=for-the-badge)
 ![IoT](https://img.shields.io/badge/IoT-0F766E?style=for-the-badge)
